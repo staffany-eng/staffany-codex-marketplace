@@ -1,0 +1,20 @@
+{
+  "name": "staffany-codex-marketplace",
+  "interface": {
+    "displayName": "StaffAny Codex Plugins"
+  },
+  "plugins": [
+    {
+      "name": "staffany-workspace-api",
+      "source": {
+        "source": "local",
+        "path": "./plugins/staffany-workspace-api"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

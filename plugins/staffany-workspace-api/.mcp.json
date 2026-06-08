@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "staffany-workspace-api": {
+      "command": "node",
+      "args": ["./scripts/mcp-server.mjs"],
+      "cwd": ".",
+      "env_vars": [
+        "STAFFANY_WORKSPACE_API_BASE_URL",
+        "STAFFANY_WORKSPACE_API_TOKEN"
+      ],
+      "startup_timeout_sec": 10,
+      "tool_timeout_sec": 120
+    }
+  }
+}

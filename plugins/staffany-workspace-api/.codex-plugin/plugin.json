@@ -1,0 +1,27 @@
+{
+  "name": "staffany-workspace-api",
+  "version": "0.1.0+codex.20260606233441",
+  "description": "Read-only StaffAny tools for Codex.",
+  "author": {
+    "name": "StaffAny"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "StaffAny",
+    "shortDescription": "Query StaffAny data from Codex.",
+    "longDescription": "Adds read-only MCP tools and guidance for safely querying StaffAny beta Workspace API endpoints from Codex.",
+    "developerName": "StaffAny",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Verify my current StaffAny organisation.",
+      "Summarize StaffAny payroll for a month.",
+      "Inspect StaffAny timesheets for a date range."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "mcpServers": "./.mcp.json"
+}
