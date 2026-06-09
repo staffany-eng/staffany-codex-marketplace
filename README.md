@@ -7,7 +7,7 @@ This repository exposes the StaffAny Workspace API plugin as a Codex plugin mark
 Run this once in a terminal:
 
 ```bash
-codex plugin marketplace add kaiyisg/staffany-codex-marketplace --ref main
+codex plugin marketplace add staffany-eng/staffany-codex-marketplace --ref main
 ```
 
 Then restart Codex and open **Plugins**. Select **StaffAny Codex Plugins**, install **StaffAny**, and start a new thread with:
